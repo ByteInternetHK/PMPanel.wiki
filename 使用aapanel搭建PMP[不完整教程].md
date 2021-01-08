@@ -71,29 +71,6 @@ ln -s /usr/java/jdk1.8.0_212/bin/java /sbin/java
 2. 上传后端panel.jar和application.properties文件至服务器目录（eg: /usr/local/panel/文件夹下,没有的话,就 mkdir /usr/local/panel）
 
 3. 配置application.properties
-```
-
-# 数据库设置
-# [dev, prod]
-spring.profiles.active=dev
-spring.datasource.url=jdbc:mysql://localhost:3306/填写自己的数据库名称?characterEncoding=UTF-8&serverTimezone=Asia/Shanghai
-spring.datasource.username=数据库用户名
-spring.datasource.password=数据库密码
-
-# Redis服务器地址
-spring.redis.host=127.0.0.1
-# Redis服务器连接端口
-spring.redis.port=6379
-# Redis服务器连接密码（默认为空）
-#spring.redis.password=
-
-# [md5, sha256, bcrypt],md5 & sha256 可以配置salt, bcrypt不用配置
-setting.pwdMethod=sha256
-setting.salt=
-
-# 开启某鼠客户端登录
-client.enable=false
-```
 
 4. 在该目录下执行java -jar panel-xxx.jar 看后端运行是否报错,若无错误,在宝塔里配置一下supervisor即可
 
