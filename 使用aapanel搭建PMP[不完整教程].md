@@ -33,7 +33,7 @@ location /api/ {
 
 2. 将user page & admin page的前端文件上传至网站目录下
 
-3. 访问主站域名,可以打开登录界面(eg:localhost,localhost/admin)即成功
+3. 访问主站域名,可以打开登录界面(eg:http://example.com, http://example.com/admin) 即成功
 ---
 #### 数据库
 
@@ -77,3 +77,19 @@ ln -s /usr/java/jdk1.8.0_212/bin/java /sbin/java
 ---
 
 搭建完成以后, 默认注册的第一个用户为管理员用户
+
+---
+
+webapi的配置与pmpanel差不多,webapi是9090端口,pmpanel是8080端口
+webapi的网站的nginx修改如下:
+```
+location / {
+  # 解决springboot中获取远程ip的问题
+  proxy_set_header Host $host;
+  proxy_set_header X-Real-IP $remote_addr;
+  proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+  proxy_pass http://127.0.0.1:9090/;
+  proxy_http_version 1.1;
+  proxy_set_header Connection "";
+}
+```
