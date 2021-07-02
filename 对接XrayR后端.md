@@ -67,3 +67,15 @@ Nodes:
           ALICLOUD_ACCESS_KEY: aaa
           ALICLOUD_SECRET_KEY: bbb
 ```
+
+3. docker-compose up -d 启动容器
+
+一些常用的docker命令
+```shell
+docker ps 查看当前运行的容器
+docker ps -a 查看所有容器
+docker logs -f --tail 100 容器name 查看该容器最近的100条日志(可以用于检查对接日志)
+docker stop 容器name 停止容器
+docker start 容器name 启动容器
+docker restart 容器name 重启容器
+```
