@@ -23,11 +23,9 @@ setting.checkin.max=500
 ---
 
 bot有以下指令
-
-> /site 查看官网地址
-
-> /info 查看绑定用户信息
-
-> /ticket 发起工单, 格式为 工单标题:工单内容
-
-> /checkin 签到获取流量
+```
+site - 查询官网地址
+info - 查询账户信息
+ticket - 发起工单, 格式为 工单标题:工单内容
+checkin - 签到获取流量
+```
